@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>日記×ToDoアプリ</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<h1>日記×ToDoアプリ</h1>
+<div>
+    <h2>ToDoリスト</h2>
+    <input type="text" id="todo-input" placeholder="ToDoを入力">
+    <button>追加</button>
+    <ul id="todo-list">
+    </ul>
+
+    <h2>日記</h2>
+    <textarea id="diary-input" placeholder="今日の日記を書こう"></textarea>
+    <button>保存</button>
+
+</div>
